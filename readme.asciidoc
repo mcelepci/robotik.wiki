@@ -5,18 +5,16 @@
 
 == Hog-Man Nedir?
 
-HOG-Man kısıtlama ağı için bir optimizasyon yaklaşımıdır. Uygulanan, oldukça etkili bir hata minimizasyon prosedürü sağlar. HOG-Man'ın 2D ve 3D versiyonu vardır.
+HOG-Man, grafik tabanlı SLAM için bir optimizasyon yaklaşımıdır. Altta yatan alanın bir Öklid uzayı değil, bir manifold olduğunu düşünen oldukça etkili bir hata minimizasyon prosedürü sağlar. Ayrıca, çevrimiçi haritalama sırasında operasyonları son derece verimli bir şekilde gerçekleştirmek için kullanılan bir poz-grafikler hiyerarşisi üretir. Yaklaşım 2B ve 3B'de işe yarıyor.
 
 == Telif Hakkı ve Lisans Bilgileri
 
-HOG-Man, GNU Lesser General Public License 3.0 kapsamında lisanslanmıştır. Temel algoritmanın parçası olmayan graph_viewer, GNU Genel Kamu Lisansı 3.0 ile lisanslanmıştır.
+Bu yazılım, yararlı olacağı ümidi ile dağıtılır ancak herhangi bir garantisi olmadan; BELİRLİ BİR AMACA UYGUNLUK VEYA SATILABİLİRLİK KONUSUNDA ZIMNİ KAPSAM DIŞI TUTULAMAZ. 
+Yazarlar, OpenSLAM.org kullanıcılarının kaynak kodunu kendi araştırmaları için kullanmasına ve değiştirmesine izin verir. Herhangi bir ticari başvuru, yeniden dağıtım, vb. Kullanıcılar ve yazarlar arasında ayrı ayrı düzenlenmeli ve OpenSLAM.org tarafından kapsanmamaktadır. 
 
-=== Harici Yazılım
+HOG-Man, LGPL v.3 kapsamında lisanslanmıştır
 
-  EXTERNAL klasöründe bulunan yazılımlar :
-  http://www.cise.ufl.edu/research/sparse/CSparse/
-  http://www.libqglviewer.com/
-  
+ 
 === Hızlı Kurulum Kılavuzu (Depo-repository- İle)
 
 
