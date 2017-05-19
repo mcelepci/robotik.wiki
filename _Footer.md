@@ -1,1 +1,1 @@
-![](https://taa-ankara.org.tr/images/footerBottom.png)
+![](http://www.radyo38.net/images/footer.png)
