@@ -1,7 +1,6 @@
-:imagesdir: Kurulum resim
-
+:imagesdir: Resimler
+ 
 # Hierarchical Optimization for Pose Graphs  Kurulum Dokümantasyonu
-
 
 == Hog-Man Nedir?
 
@@ -12,10 +11,13 @@ HOG-Man, grafik tabanlı SLAM için bir optimizasyon yaklaşımıdır. Altta yat
 Bu yazılım, yararlı olacağı ümidi ile dağıtılır ancak herhangi bir garantisi olmadan; BELİRLİ BİR AMACA UYGUNLUK VEYA SATILABİLİRLİK KONUSUNDA ZIMNİ KAPSAM DIŞI TUTULAMAZ. 
 Yazarlar, OpenSLAM.org kullanıcılarının kaynak kodunu kendi araştırmaları için kullanmasına ve değiştirmesine izin verir. Herhangi bir ticari başvuru, yeniden dağıtım, vb. Kullanıcılar ve yazarlar arasında ayrı ayrı düzenlenmeli ve OpenSLAM.org tarafından kapsanmamaktadır. 
 
-HOG-Man, LGPL v.3 kapsamında lisanslanmıştır
+HOG-Man, LGPL v.3 kapsamında lisanslanmıştır.
+
+== Donanım / Yazılım Gereksinimleri 
+Linux (GCC) altında geliştirildi. Linux ve Windows altında test edilmiştir. CSparse gereklidir.
 
  
-=== Hızlı Kurulum Kılavuzu (Depo-repository- İle)
+== Hızlı Kurulum Kılavuzu (Depo-repository- İle)
 
 
  $ svn co http://www.openslam.org/data/svn/hog-man
@@ -79,9 +81,7 @@ Bir veri kümesini çevrimdışı çalıştırmak için;
 
  bin/hogman3d -guiout -batch -chol file-incrementally.graph | bin/graph_viewer
  
- 
 
  130201045 Muhammed CELEPCİ::
  110201121 Osman AKTÜRK::
  130201126 Fahri KARACA::
- 
